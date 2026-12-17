@@ -29,7 +29,7 @@ export default function Home() {
         </h1>
 
         <p className="mt-6 max-w-xl text-lg text-white/70">
-          My first Railway practice project, now deployed automatically from GitHub.
+          Testing a new feature on staging
         </p>
 
         <div className="mt-14 grid w-full gap-4 sm:grid-cols-2 lg:grid-cols-4">
