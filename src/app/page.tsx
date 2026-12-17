@@ -46,7 +46,7 @@ export default function Home() {
         </div>
 
         <div className="mt-14 w-full rounded-2xl border border-white/10 bg-black/30 p-6 text-left font-mono text-sm">
-          <div className="mb-3 text-white/50">// deployment info</div>
+          <div className="mb-3 text-white/50">{"// deployment info"}</div>
           <div>
             commit: <span className="text-yellow-300">{commit}</span>
           </div>
